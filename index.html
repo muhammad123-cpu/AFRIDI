@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afridi Double Glazing Windows | Professional Door & Window Services</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .star-rating input { display: none; }
+        .star-rating label { cursor: pointer; color: #cbd5e1; font-size: 1.5rem; transition: color 0.2s; }
+        .star-rating label:hover,
+        .star-rating label:hover ~ label,
+        .star-rating input:checked ~ label { color: #f59e0b; }
+        .star-rating { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 0.25rem; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Top Bar -->
+    <div class="bg-slate-900 text-white text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-sky-500 text-white">LOCATION</span>
+                <span class="text-slate-300"><i class="fa-solid fa-location-dot text-sky-400 mr-1"></i> Lodge Avenue, Dagenham, RM9</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="tel:0794841725" class="hover:text-sky-400 transition-colors flex items-center gap-1 font-bold">
+                    <i class="fa-solid fa-phone text-sky-400"></i> 0794841725
+                </a>
+                <span class="hidden md:inline text-slate-700">|</span>
+                <span class="hidden md:inline text-slate-300">
+                    <i class="fa-regular fa-clock text-sky-400 mr-1"></i> Mon-Sat: 8AM-4PM | Sun: Emergency Only
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-40 glass-nav border-b border-slate-200/80" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-600 to-cyan-500 flex items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-shield-halved text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl sm:text-2xl font-black tracking-tight text-slate-900">Afridi <span class="text-sky-600">Double Glazing</span></span>
+                        <span class="block text-[10px] uppercase font-bold tracking-widest text-slate-400 -mt-1">Windows & Doors Specialist</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center gap-8 font-semibold text-slate-600 text-sm">
+                    <a href="#services" class="hover:text-sky-600 transition-colors">Our Services</a>
+                    <a href="#why-us" class="hover:text-sky-600 transition-colors">Why Choose Us</a>
+                    <a href="#reviews" class="hover:text-sky-600 transition-colors">Customer Reviews</a>
+                    <a href="#get-in-touch" class="hover:text-sky-600 transition-colors">Get in Touch</a>
+                </div>
+
+                <!-- Call & Contact CTA -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="tel:0794841725" class="flex items-center gap-2 font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 px-4 py-2.5 rounded-xl transition-all">
+                        <i class="fa-solid fa-phone text-sky-600"></i>
+                        <span>0794841725</span>
+                    </a>
+                    <a href="#get-in-touch" class="bg-sky-600 hover:bg-sky-700 text-white font-bold px-5 py-2.5 rounded-xl shadow-md shadow-sky-600/20 transition-all hover:-translate-y-0.5">
+                        Get in Touch
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+            <a href="#services" class="block py-2 font-semibold text-slate-700">Our Services</a>
+            <a href="#why-us" class="block py-2 font-semibold text-slate-700">Why Choose Us</a>
+            <a href="#reviews" class="block py-2 font-semibold text-slate-700">Customer Reviews</a>
+            <a href="#get-in-touch" class="block py-2 font-semibold text-slate-700">Get in Touch</a>
+            <div class="pt-4 border-t border-slate-100 flex flex-col gap-3">
+                <a href="tel:0794841725" class="w-full flex items-center justify-center gap-2 font-bold text-slate-800 bg-slate-100 py-3 rounded-xl">
+                    <i class="fa-solid fa-phone text-sky-600"></i> Call 0794841725
+                </a>
+                <a href="#get-in-touch" class="w-full text-center bg-sky-600 text-white font-bold py-3 rounded-xl">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-slate-900 text-white py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80" alt="Double Glazing Windows" class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-400/30 text-sky-300 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-location-dot"></i> Based in Dagenham Lodge Avenue RM9
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
+                        Afridi Double <span class="bg-gradient-to-r from-sky-400 to-cyan-300 bg-clip-text text-transparent">Glazing Windows</span>
+                    </h1>
+                    <p class="text-lg text-slate-300 max-w-2xl font-light">
+                        Expert supply and installation of UPVC Windows, Bi-Folding Doors, Sky Lanterns, Porches, Glass Replacements, and Repairs. Premium standards with prompt, clean service.
+                    </p>
+                    
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#get-in-touch" class="flex items-center justify-center gap-3 bg-sky-600 hover:bg-sky-500 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-sky-600/30 transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Get in Touch</span>
+                        </a>
+                        <a href="tel:0794841725" class="flex items-center justify-center gap-3 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all">
+                            <i class="fa-solid fa-phone text-sky-400"></i>
+                            <span>Call 0794841725</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Highlights -->
+                    <div class="pt-8 grid grid-cols-2 gap-4 border-t border-slate-800/80 text-left">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-bolt-lightning"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-white text-base">Fast Service</div>
+                                <div class="text-xs text-slate-400">Quick Turnaround & Repairs</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-broom"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-white text-base">Clean Service</div>
+                                <div class="text-xs text-slate-400">Tidy Installation Teams</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Direct Call Card -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl text-slate-900 border border-white">
+                        <h3 class="text-2xl font-black mb-1 text-slate-900">Need Immediate Help?</h3>
+                        <p class="text-slate-600 text-sm mb-6">Call the owner directly or email for bookings, enquiries, and advice.</p>
+                        
+                        <a href="tel:0794841725" class="w-full flex items-center justify-center gap-3 bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 rounded-xl shadow-lg mb-4 transition-all">
+                            <i class="fa-solid fa-phone text-sky-400 text-xl"></i>
+                            <span class="text-lg">Call Owner: 0794841725</span>
+                        </a>
+
+                        <div class="space-y-3 pt-2 border-t border-slate-200">
+                            <div class="flex items-center gap-3 text-sm text-slate-700">
+                                <i class="fa-solid fa-envelope text-sky-600"></i>
+                                <span>Email: <a href="mailto:afzalwaziri@yahoo.com" class="font-bold hover:text-sky-600">afzalwaziri@yahoo.com</a></span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-slate-700">
+                                <i class="fa-solid fa-location-dot text-sky-600"></i>
+                                <span>Dagenham Lodge Avenue RM9</span>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-slate-700">
+                                <i class="fa-solid fa-clock text-sky-600"></i>
+                                <span>Mon - Sun: 8:00 AM - 4:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Showcase Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sky-600 font-bold text-sm tracking-wider uppercase">Our Expertise</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-2">Services We Provide</h2>
+                <p class="text-slate-600 mt-3 text-lg">From full property window replacements to custom sky lanterns and emergency repairs.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1. Bi Folding Doors -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-table-columns"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Bi-Folding Doors</h3>
+                    <p class="text-slate-600 text-sm">Sleek multi-panel bifold door installations providing wide panoramic garden views with effortless glide.</p>
+                </div>
+
+                <!-- 2. UPVC Windows -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-border-all"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">UPVC Windows</h3>
+                    <p class="text-slate-600 text-sm">Custom-fit double glazed UPVC windows engineered for noise insulation, safety, and modern appearance.</p>
+                </div>
+
+                <!-- 3. UPVC Doors -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-door-closed"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">UPVC Doors</h3>
+                    <p class="text-slate-600 text-sm">Durable front and back UPVC doors built with high-security locks for maximum home protection.</p>
+                </div>
+
+                <!-- 4. Porches -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-house-chimney-window"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Porch Installations</h3>
+                    <p class="text-slate-600 text-sm">Custom front porch extensions adding valuable extra space, security, and entrance elegance to your property.</p>
+                </div>
+
+                <!-- 5. Sky Lanterns -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Sky Lanterns</h3>
+                    <p class="text-slate-600 text-sm">Architectural roof glass lanterns filling your flat roof extension with abundant natural sunlight.</p>
+                </div>
+
+                <!-- 6. Glass Replacement -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Glass Replacement</h3>
+                    <p class="text-slate-600 text-sm">Replacement of cracked, broken, or misted condensation-damaged double glazing glass units.</p>
+                </div>
+
+                <!-- 7. Repairs -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Repairs & Maintenance</h3>
+                    <p class="text-slate-600 text-sm">Fixing broken window handles, hinges, sticky door locks, and rubber weather seal leaks.</p>
+                </div>
+
+                <!-- 8. Aluminium Doors -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-door-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Aluminium Doors</h3>
+                    <p class="text-slate-600 text-sm">Ultra-slim architectural aluminium door profiles offering modern aesthetics and strength.</p>
+                </div>
+
+                <!-- 9. Aluminium Windows -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-sky-500 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-window-maximize"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Aluminium Windows</h3>
+                    <p class="text-slate-600 text-sm">Premium grade aluminium window frames with sleek profiles and weather resistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Trust Cards -->
+    <section id="why-us" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-sky-600 font-bold text-sm tracking-wider uppercase">Our Commitment</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-2">Why Afridi Double Glazing Windows?</h2>
+                <p class="text-slate-600 mt-3 text-lg">Reliable workmanship, clear pricing, and tidy installations across Dagenham RM9 and surrounding areas.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-white border border-slate-200">
+                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-bolt-lightning"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Fast Turnaround</h3>
+                    <p class="text-slate-600 text-sm">Prompt responses, dependable scheduling, and rapid glass or hardware repairs when urgent.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border border-slate-200">
+                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Spotless Finish</h3>
+                    <p class="text-slate-600 text-sm">We protect floors and surfaces during installation and leave your property clean and tidy.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border border-slate-200">
+                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Security & Insulation</h3>
+                    <p class="text-slate-600 text-sm">Multi-point locking systems and double-glazed units built for thermal efficiency and quiet interiors.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-white border border-slate-200">
+                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Direct Owner Support</h3>
+                    <p class="text-slate-600 text-sm">Speak directly with the owner on <a href="tel:0794841725" class="text-sky-600 font-semibold">0794841725</a> for straightforward advice from start to finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-sky-600 font-bold text-sm tracking-wider uppercase">Feedback</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-2">Customer Reviews</h2>
+                <p class="text-slate-600 mt-3 text-lg">See what local homeowners say or leave your own rating below.</p>
+            </div>
+
+            <div id="reviews-grid" class="grid md:grid-cols-3 gap-6 mb-14"></div>
+
+            <!-- Add a Review Form -->
+            <div class="max-w-2xl mx-auto bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+                <h3 class="text-xl font-bold text-slate-900 mb-4">Leave a Review</h3>
+                <form id="review-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">Your Rating</label>
+                        <div class="star-rating">
+                            <input type="radio" id="star5" name="rating" value="5" checked><label for="star5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                        </div>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <input type="text" id="reviewer-name" required placeholder="Your Name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                        <input type="text" id="reviewer-area" placeholder="Area (e.g., Dagenham RM9)" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    </div>
+                    <textarea id="reviewer-comment" rows="3" required placeholder="Share details about your windows, doors, or repair..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
+                    <button type="submit" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl text-sm transition-colors">
+                        Post Review
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get in Touch Section -->
+    <section id="get-in-touch" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+                <div>
+                    <span class="text-sky-600 font-bold text-sm tracking-wider uppercase">Contact</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-2">Get in Touch</h2>
+                    <p class="text-slate-600 mt-3 text-lg">Based on Lodge Avenue in Dagenham (RM9), serving homeowners and commercial properties locally.</p>
+
+                    <div class="mt-8 space-y-4">
+                        <a href="tel:0794841725" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-sky-500 transition-colors">
+                            <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-500 font-semibold uppercase">Phone</div>
+                                <div class="text-base font-bold text-slate-900">0794841725</div>
+                            </div>
+                        </a>
+
+                        <a href="mailto:afzalwaziri@yahoo.com" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-sky-500 transition-colors">
+                            <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-500 font-semibold uppercase">Email</div>
+                                <div class="text-base font-bold text-slate-900">afzalwaziri@yahoo.com</div>
+                            </div>
+                        </a>
+
+                        <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200">
+                            <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs text-slate-500 font-semibold uppercase">Location & Hours</div>
+                                <div class="text-base font-bold text-slate-900">Lodge Avenue, Dagenham, RM9</div>
+                                <div class="text-xs text-slate-500">Mon–Sat: 8:00 AM – 4:00 PM | Sun: Emergency Only</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rounded-3xl bg-slate-900 text-white p-8 sm:p-10">
+                    <h3 class="text-2xl font-black mb-3">Ready to upgrade your windows or doors?</h3>
+                    <p class="text-slate-300 text-sm mb-6">Call directly or reach out by email to discuss your windows, doors, glass replacement, or repair needs.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                        <div class="flex-1 text-center bg-sky-600 text-white font-bold py-3.5 px-6 rounded-xl select-text">
+                            email at : afzalwaziri@yahoo.com
+                        </div>
+                        <a href="tel:0794841725" class="flex-1 text-center bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold py-3.5 px-6 rounded-xl transition-colors">
+                            Call 0794841725
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-8 px-4 border-t border-slate-800 text-sm">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div><strong class="text-white">Afridi Double Glazing Windows</strong> — Lodge Avenue, Dagenham, RM9</div>
+            <div>Contact: <a href="tel:0794841725" class="text-sky-400 hover:underline">0794841725</a> | <a href="mailto:afzalwaziri@yahoo.com" class="text-sky-400 hover:underline">afzalwaziri@yahoo.com</a></div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Persistent reviews via localStorage
+        const REVIEWS_STORAGE_KEY = 'afridi_glazing_reviews_v1';
+        const DEFAULT_REVIEWS = [
+            {
+                rating: 5,
+                name: 'Tariq M.',
+                area: 'Dagenham RM9',
+                comment: 'Replaced two misted double-glazed units and adjusted our front UPVC door lock on the same week. Quick, clean, and reasonably priced.'
+            },
+            {
+                rating: 5,
+                name: 'Hannah P.',
+                area: 'Barking',
+                comment: 'Fitted our new bi-folding doors and kitchen window with zero mess left behind. Smooth operation and great insulation.'
+            },
+            {
+                rating: 4.5,
+                name: 'Darius K.',
+                area: 'Romford',
+                comment: 'Called directly for help with a porch installation. Polite team and solid workmanship throughout.'
+            }
+        ];
+
+        const reviewForm = document.getElementById('review-form');
+        const reviewsGrid = document.getElementById('reviews-grid');
+
+        function loadReviews() {
+            try {
+                const raw = localStorage.getItem(REVIEWS_STORAGE_KEY);
+                if (!raw) {
+                    localStorage.setItem(REVIEWS_STORAGE_KEY, JSON.stringify(DEFAULT_REVIEWS));
+                    return [...DEFAULT_REVIEWS];
+                }
+                const parsed = JSON.parse(raw);
+                return Array.isArray(parsed) ? parsed : [...DEFAULT_REVIEWS];
+            } catch (err) {
+                return [...DEFAULT_REVIEWS];
+            }
+        }
+
+        function saveReviews(reviews) {
+            try {
+                localStorage.setItem(REVIEWS_STORAGE_KEY, JSON.stringify(reviews));
+            } catch (err) {
+                // Ignore storage quota or privacy mode errors
+            }
+        }
+
+        function buildStarsHtml(rating) {
+            return Array.from({ length: 5 }, (_, idx) => {
+                const starNum = idx + 1;
+                if (rating >= starNum) {
+                    return '<i class="fa-solid fa-star"></i>';
+                }
+                if (rating >= starNum - 0.5) {
+                    return '<i class="fa-solid fa-star-half-stroke"></i>';
+                }
+                return '<i class="fa-regular fa-star"></i>';
+            }).join('');
+        }
+
+        function renderReviews(reviews) {
+            reviewsGrid.innerHTML = '';
+            reviews.forEach((item) => {
+                const card = document.createElement('div');
+                card.className = 'p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm';
+
+                const starsDiv = document.createElement('div');
+                starsDiv.className = 'text-amber-400 text-sm mb-3';
+                starsDiv.innerHTML = buildStarsHtml(Number(item.rating) || 5);
+
+                const commentP = document.createElement('p');
+                commentP.className = 'text-slate-700 text-sm mb-4';
+                commentP.textContent = `"${item.comment}"`;
+
+                const authorDiv = document.createElement('div');
+                authorDiv.className = 'font-bold text-slate-900 text-sm';
+                authorDiv.textContent = item.name;
+
+                if (item.area) {
+                    const areaSpan = document.createElement('span');
+                    areaSpan.className = 'text-slate-400 font-normal';
+                    areaSpan.textContent = ` - ${item.area}`;
+                    authorDiv.appendChild(areaSpan);
+                }
+
+                card.appendChild(starsDiv);
+                card.appendChild(commentP);
+                card.appendChild(authorDiv);
+                reviewsGrid.appendChild(card);
+            });
+        }
+
+        let storedReviews = loadReviews();
+        renderReviews(storedReviews);
+
+        reviewForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const rating = parseInt(reviewForm.querySelector('input[name="rating"]:checked')?.value || '5', 10);
+            const name = document.getElementById('reviewer-name').value.trim();
+            const area = document.getElementById('reviewer-area').value.trim();
+            const comment = document.getElementById('reviewer-comment').value.trim();
+
+            if (!name || !comment) return;
+
+            storedReviews.unshift({ rating, name, area, comment });
+            saveReviews(storedReviews);
+            renderReviews(storedReviews);
+            reviewForm.reset();
+        });
+    </script>
+</body>
+</html>
